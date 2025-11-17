@@ -1,0 +1,21 @@
+#footer{
+    background-color: rgb(61, 61, 61);
+    height: 130px;
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+}
+#footer-text{
+    padding-top: 15px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0;
+    gap: 20px;
+}
+.footer-text-2{
+    display: flex;
+    justify-content: center;
+    
+}
